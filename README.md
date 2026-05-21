@@ -1,0 +1,2 @@
+# AN-EFFICIENT-QUANTUM-DEEP-LEARNING-MODEL-FOR-MULTI-CLASS-BRAIN-TUMOR-CLASSIFICATION
+An AI-powered healthcare project that uses Quantum Deep Learning techniques for multi-class brain tumor classification from MRI images. The model combines CNN architecture with quantum-inspired optimization to improve accuracy, efficiency, and medical diagnosis for Glioma, Meningioma, Pituitary, and No Tumor detection.
